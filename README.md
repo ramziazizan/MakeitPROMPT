@@ -3,10 +3,6 @@
 
   <br /><br />
 
-  <img src="./public/branding/logo-horizontal.jpg" alt="makeitPROMPT Logo" width="280" />
-
-  <br /><br />
-
   <p>
     <strong>Ideas In. Specs Out.</strong> — Universal AI Spec Pack Generator for AI Coding Agents.
   </p>
