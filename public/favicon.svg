@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#1E2429" />
+  <polygon
+    points="8,8 48,8 56,16 56,56 8,56"
+    fill="none"
+    stroke="#F5DEB3"
+    stroke-width="3.2"
+    stroke-linejoin="miter"
+  />
+  <polyline
+    points="18,22 28,32 18,42"
+    fill="none"
+    stroke="#F5DEB3"
+    stroke-width="4.2"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <rect x="27" y="40" width="14" height="4.2" fill="#F5DEB3" />
+  <rect x="44" y="21" width="5.5" height="23" fill="#EED199" />
+</svg>
