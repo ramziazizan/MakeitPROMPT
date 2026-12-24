@@ -10,8 +10,7 @@
     <img src="https://img.shields.io/badge/Vite-6-1E2429?style=flat-square&logo=vite&logoColor=F5DEB3" alt="Vite 6" />
     <img src="https://img.shields.io/badge/Tailwind_CSS-4-1E2429?style=flat-square&logo=tailwindcss&logoColor=F5DEB3" alt="Tailwind CSS 4" />
     <img src="https://img.shields.io/badge/BYOK-100%25_Client--Side-F5DEB3?style=flat-square&labelColor=1E2429" alt="BYOK 100% Client-Side" />
-    <img src="https://img.shields.io/badge/License-MIT-F5DEB3?style=flat-square&labelColor=1E2429" alt="License MIT" />
-    [![License: MIT](https://img.shields.io/badge/License-MIT-F5DEB3?style=for-the-badge&labelColor=1E2429)](./LICENSE)
+    <img src="https://img.shields.io/badge/License-MIT-F5DEB3?style=for-the-badge&labelColor=1E2429" />
 
   </p>
 
